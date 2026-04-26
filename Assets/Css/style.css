@@ -1,0 +1,109 @@
+#logo-img{
+    border-radius: 50%;
+}
+
+#logo-heading{
+    font-size: 10px;
+    font-family: system-ui;
+}
+
+#navbar-ul{
+    width:50%;
+    margin-left:5%
+}
+
+#offer-purchase{
+    display: flex;
+    justify-content: center;
+    
+}
+
+.domestic-col,.wwc-col{
+    box-sizing: border-box;
+    
+    background-color: #75ea98;
+    border-radius: 15px;
+    box-shadow: 3px 3px 4px 2px gainsboro;
+}
+
+.domestic-col:hover{
+    box-shadow: 0px 0px 0px 0px transparent;
+}
+.wwc-col:hover{
+     box-shadow: 0px 0px 0px 0px transparent;
+}
+.services{
+    display: flex;
+    justify-content: space-around;
+    margin-top:30%;
+    margin-bottom: 13%;
+}
+
+
+.dom-btn,.wwc-btn{
+   display: flex;
+   justify-content: center;
+   
+}
+
+.trademark{
+    width:15%;
+     margin:0 auto;
+    
+    font-family: fantasy; 
+}
+
+.footer{
+    background-color: #666630;
+    font-family: fantasy;
+}
+
+.notification-div{
+    width:35%;
+   
+    display: none;
+    position:fixed;
+    top:15%;
+    right:15%;
+    left:15%;
+    z-index: 10;
+    background-color: blueviolet;
+    border-radius: 15px;
+}
+
+
+.reg-button,.login-button{
+    margin-bottom:3%;
+}
+.login-line{
+    margin-right:0
+}
+.reg-button{
+    margin-left:2%;
+}
+
+.login-button{
+    margin-right:2%;
+}
+.navbar{
+    background-color: #666630;
+    font-family: fantasy;
+}
+
+.offer-col-1{
+    height:300px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    background-color: cornflowerblue;
+    border-radius: 15px;
+    margin-left: 8%;
+     box-shadow: 3px 3px 4px 2px gainsboro;
+}
+
+.offer-purchase{
+    margin-top:8%;
+    background-color: cadetblue;
+}
+
+.offer-col-1:hover{
+    box-shadow: 0px 0px 0px 0px transparent;
+}

@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="Assets/Css/style.css" rel="stylesheet" />
+    <link href="./Assets/Css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+   
+</head>
+<body style="background-color:#c9d613;">
+     <!--Navigation bar start:-->
+    <nav class="navbar navbar-expand-lg navbar-light" >
+        <div class="container-fluid d-flex justify-content-between align-items-center">
+            <a class="navbar-brand " href="#">
+                <img class="logoImg" src="Assets/Images/lib_logo.png" height="56px" width="auto" alt="">
+                SiMpLy-LiB
+            </a>
+            
+            
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent" >
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0 d-flex justify-content-between"  id="navbar-ul">
+                    <li class="nav-item">
+                        <a href="index.html" target="_blank" class="nav-link " aria-current="page">Home</a>
+                    </li>
+                    
+                    <li class="nav-item" style="position: relative;">
+                        <a href="#" target="_blank"  class="nav-link dropdown-toggle " id="navbardropdown" role="button" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">Collections:</a>
+                        <ul class="dropdown-menu " aria-labelledby="#navbardropdown">
+                            <li><a class="dropdown-item " target="_blank" href="domestic_collections.html">Domestic Collections</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item " target="_blank" href="#">World Wide Collections</a></li>
+                            
+                        </ul>
+                    </li>
+
+                    <li class="nav-item">
+                        <a href="purchase.html" class="nav-link ">Purchase</a>
+                    </li>
+                    
+                </ul>
+                
+                <ul class="navbar-nav mb-2 mb-lg-0 loginLink" >
+                    <li class="nav-item login-item">
+                        <a href="login.html" target="_blank" class="nav-link">Login</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+<!--Navigation bar end!-->  
+
+<div class="container-fluid">
+ <div class="row mt-5">
+    <div class="col">
+        <form action="" class="searchForm">
+        <label for="form-control">Search Book:</label>
+        <p><input type="text" id="form-control"></p><button class="btn btn-dark " id="search-button">SEARCH</button>
+    </form>
+    </div>
+ </div>
+<div class="row me-5">
+   <div class="col"></div>
+    <table>
+        <thead>
+            <th >Books Available: </th>
+            <th >Books Details: </th>
+            <th >Price: </th>
+        </thead>
+        <tbody>
+            <tr id="trow">
+                
+            </tr>
+        </tbody>
+    </table>
+   </div>
+</div>
+    
+
+    <div class="row  footer">
+                <div class="col-md-4">
+                    
+                  <h5> <i class="bi bi-house-gear"></i> Address:</h5>
+                  <p>4D,13,The Jackson Street,</p><hr/>
+                  <p>towards Lost in Paradise, xu landmark,</p><hr/>
+                  <p>Rose-Valley, Shibuya,Japan</p>
+                
+                </div>
+
+                <div class="col-md-4">
+                                 <h5><i class="bi bi-link"></i> Quick Links:</h5>
+                                 <p><a href="www.instagram.com" class="anchor" target="_blank"><i class="bi bi-instagram text-danger"></i></a></p><hr/>
+                                <p><a href="www.Facebook.com" class="anchor" target="_blank"><i class="bi bi-facebook text-primary"></i></a></p><hr/>
+                                <p><a href="https://www.crunchyroll.com/" class="anchor" target="_blank"><i class="bi bi-ethernet"></i></a></p>
+                               
+                </div>
+
+                <div class="col-md-4">
+                   <h5><i class="bi bi-person-rolodex"></i> Contact:</h5>
+                    <p><i class="bi bi-telephone-fill"></i>:1234567</p><hr/>
+                    <p><i class="bi bi-envelope-at"></i>:simplilib732@gmail.com</p>
+                    
+                </div><hr>
+                  
+            </div>
+           <p class="trademark ">&copy;SiMpLy-LiB, llc</p>
+</div>
+    <script src="./Assets/Js/books_display.js"></script>
+    <script src="./Assets/Js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

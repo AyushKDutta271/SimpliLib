@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    <link href="Assets/Css/style.css" rel="stylesheet" />
+    <link href="./Assets/Css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+   
+</head>
+<body style="background-color:#c9d613;">
+    <!--Navigation bar start:-->
+    <nav class="navbar navbar-expand-lg navbar-light " >
+        <div class="container-fluid d-flex justify-content-between align-items-center">
+            <a class="navbar-brand" href="index.html">
+                <img class="logoImg" src="Assets/Images/lib_logo.png" height="56px" width="auto" alt="">
+                SiMpLy-LiB
+            </a>
+            
+            
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent" >
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0 d-flex justify-content-between"  id="navbar-ul">
+                    <li class="nav-item">
+                        <a href="index.html" target="_blank" class="nav-link " aria-current="page">Home</a>
+                    </li>
+                    
+                    <li class="nav-item" style="position: relative;">
+                        <a href="#" class="nav-link dropdown-toggle" id="navbardropdown" role="button" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">Collections:</a>
+                        <ul class="dropdown-menu " aria-labelledby="#navbardropdown">
+                            <li><a class="dropdown-item " target="_blank" href="domestic_collections.html">Domestic Collections</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item " target="_blank" href="wwc_books_display.html">World Wide Collections</a></li>
+                            
+                        </ul>
+                    </li>
+
+                    <li class="nav-item">
+                        <a href="purchase.html" target="_blank" class="nav-link ">Purchase</a>
+                    </li>
+                    
+                </ul>
+                
+                <ul class="navbar-nav mb-2 mb-lg-0 loginLink" ">
+                    <li class="nav-item login-item">
+                        <a href="login.html" target="_blank" class="nav-link ">Login</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+<!--Navigation bar end!-->    
+
+    <div class="container-fluid">   <!--main content start-->
+            <div class="row mt-5">     <!--Offer Row Start-->
+                <div class="col-md-3 offer-col-1" ">
+                    <h3 align="center"><b>Discount Offer! Hurry!</b></h3>
+                    <div class="time-clock">
+                        <div class="time-heading d-flex justify-content-around">
+                            <span align="center" style="color:#000080"><b>Hrs</b></span>
+                            <span align="center" style="color:#000080"><b>Mins</b></span>
+                            <span align="center" style="color:#000080"><b>Secs</b></span>
+                        </div>
+
+                        <div class="time-content d-flex justify-content-around">
+                            <span id="hrs-content" align="center"></span>
+                            <span id="mins-content" align="center"></span>
+                            <span id="secs-content" align="center"></span>
+                        </div>
+                    </div>
+                     <p style="text-indent: 50px;">
+                        Purchase upto any 5 your favourite books with discount of 20% on total price!
+                        
+                     </p>
+                     <p id="offer-purchase">
+                        <a href="purchase.html"><button class="btn btn-primary offer-purchase" >Purchase Now</button></a>
+                     </p>
+                </div>
+
+                <div class="col">
+                    <b>I</b>ntroducing <mark>simpliLib</mark>, your ultimate <mark>library app</mark> designed to cater to all your reading needs! Within our virtual shelves, you will discover an extensive <b>collection of books</b>, <b>including magazines</b>, <b>biographies</b>, <b>autobiographies</b>, <b>novels</b>, <b>comics</b>, <b>mangas</b>, <b>news articles</b>, <b>storybooks</b>, and much more. Whether you are a passionate reader, a student researching a topic, or simply someone looking to unwind with a captivating tale, simpliLib has something for everyone. We understand that reading can sometimes be an expensive habit, which is why we are delighted to offer occasional discounts for bulk purchases. If you're looking to stock up on your favorite titles or to buy gifts for friends and family, our bulk buying discounts will help you save significantly. Additionally, we offer individual discounts that allow you to enjoy great savings on selected titles. Are you on the lookout for budget-friendly options? At simpliLib, we also feature a wonderful selection of second-hand or used books available at incredibly affordable prices. These pre-loved books not only offer a chance to save money but also come with the charm of a story that has been shared before. Don’t forget to take advantage of our special online coupons, which allow you to purchase any book at an even lower price, making reading more accessible than ever. Our platform aims to enrich your reading experience while keeping your budget in mind. Should you have any questions or inquiries about our library services, book availability, or discounts, please don’t hesitate to contact us. The simpliLib team is here to assist you, ensuring that your journey through our extensive library is as enjoyable and seamless as possible. Get ready to dive into a world of literature and knowledge with <b><mark>simpliLib</mark></b>!
+                </div>
+            </div>              <!--Offer Row End-->
+
+            <div class="row mt-5 services">   <!--services (2nd)Row Start-->
+                <div class="col-md-3 domestic-col" >
+                    <h2 align="center">Domestic</h2>
+                    <p><i class="bi bi-check-circle "></i>More than 100 books available</p>
+                    <hr>
+                    <p><i class="bi bi-check-circle"></i>Covers all the Genres</p>
+                    <hr>
+                    <p><i class="bi bi-x-square-fill text-danger"></i>Having Discount</p>
+                    <hr>
+                    <p><i class="bi bi-check-circle"></i>Contains Best Selling Magazines and Literatures</p>
+                    <hr>
+                    <p><i class="bi bi-check-circle"></i>Students Feature Available</p>
+                    <hr>
+                    <p><i class="bi bi-x-square-fill text-danger"></i>E-books available in pdf</p>
+
+                   <p class="dom-btn ">
+                     <a href="domestic_collections.html" target="_blank" class="btn btn-success">Visit</a>
+                   </p>
+                </div>
+                    <div class="col-md-3 wwc-col">
+                        <h2 align="center">World Wide</h2>
+                        <p><i class="bi bi-check-circle "></i>More than 100 books available</p>
+                        <hr>
+                        <p><i class="bi bi-check-circle "></i>Covers all the Genres</p>
+                        <hr>
+                        <p><i class="bi bi-check-circle "></i>Having Discount</p>
+                        <hr>
+                        <p><i class="bi bi-check-circle "></i>Contains Best Selling Magazines and Literatures</p>
+                        <hr>
+                        <p><i class="bi bi-check-circle "></i>Students Feature Available</p>
+                        <hr>
+                        <p><i class="bi bi-check-circle "></i>Access to Internet Books and IEEE Papers</p>
+                        
+                        <p class=" wwc-btn">
+                            <a href="wwc_books_display.html" target="_blank" class="btn btn-success">Visit</a>
+                        </p>
+                        
+                    </div>
+                   
+            </div>      <!--2nd row end-->
+
+           
+
+            <div class="row  footer"> <!--footer start-->
+                <div class="col-md-4">
+                    
+                  <h5> <i class="bi bi-house-gear"></i> Address:</h5>
+                  <p>4D,13,The Jackson Street,</p><hr/>
+                  <p>towards Lost in Paradise, xu landmark,</p><hr/>
+                  <p>Rose-Valley, Shibuya,Japan</p>
+                
+                </div>
+
+                <div class="col-md-4">
+                                 <h5><i class="bi bi-link"></i> Quick Links:</h5>
+                                 <p><a href="www.instagram.com" class="anchor" target="_blank"><i class="bi bi-instagram text-danger"></i></a></p><hr/>
+                                <p><a href="www.Facebook.com" class="anchor" target="_blank"><i class="bi bi-facebook text-primary"></i></a></p><hr/>
+                                <p><a href="https://www.crunchyroll.com/" class="anchor" target="_blank"><i class="bi bi-ethernet"></i></a></p>
+                               
+                </div>
+
+                <div class="col-md-4">
+                   <h5><i class="bi bi-person-rolodex"></i> Contact:</h5>
+                    <p><i class="bi bi-telephone-fill"></i>:1234567</p><hr/>
+                    <p><i class="bi bi-envelope-at"></i>:simplilib732@gmail.com</p>
+                    
+                </div><hr>
+                  
+            </div>                                                     <!--footer end-->
+           <p class="trademark text-dark">&copy;SiMpLy-LiB, llc</p>
+    </div>
+
+    <div class="notification-div">                                <!--notification div start-->
+        <div class="d-flex justify-content-end cross">
+            <button class="btn"><i class="bi bi-x-square-fill text-danger"></i></button>
+        </div>
+        <h3 align="center" style="background-color: peru; font-weight: bold;">Account Required!</h3>
+        <p align="center" style="color:cornsilk; ">To access this site and its any resources, we request you to please create your account.
+            This would take only 30 secs of your time as creating genuine account gives you many privileges.
+        </p>
+         <div class="d-flex justify-content-between">
+            <button class="btn btn-primary reg-button">Create Acount</button>
+            <div class="d-flex justify-content-between align-items-center">
+                <div class="login-desc d-flex justify-content-end">
+                 <span class="login-line">Have account already?</span>
+                  <button class="btn btn-primary login-button">Login</button>
+                </div>
+           
+               
+            </div>
+        </div>
+    </div>                                                      <!--notification div end-->
+    <script src="./Assets/Js/bootstrap.bundle.min.js"></script>
+    <script src="./Assets/Js/index.js"></script>
+    <script src="./Assets/Js/books_display.js"></script>
+</body>
+</html>
+
