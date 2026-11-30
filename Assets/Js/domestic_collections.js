@@ -50,9 +50,7 @@ function addBookInLibrary()
         currentIndex++;
         form.reset();
     }
-    else{
-        
-    }
+    
 }
 
 function display(index)
